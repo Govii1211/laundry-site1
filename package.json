@@ -1,7 +1,0 @@
-{
-  "name": "laundry-site",
-  "private": true,
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
-  "dependencies": { "next": "^16.1.0", "react": "^19.2.4", "react-dom": "^19.2.4" },
-  "devDependencies": { "tailwindcss": "^4.1.0", "@tailwindcss/postcss": "^4.1.0" }
-}
