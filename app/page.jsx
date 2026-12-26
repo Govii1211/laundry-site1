@@ -62,7 +62,7 @@ export default function LaundrySite() {
             We pick up your clothes, clean and press them, and bring them back to your door.
           </p>
         </div>
-
+<h1>Hii me govind hu</h1>
         <section id="order" className="rounded-lg border-2 border-dashed border-blue-900 bg-white p-6">
           <h2 className="text-2xl font-bold">Your laundry slip</h2>
           {SERVICES.map((s) => (
